@@ -1,0 +1,4 @@
+pandas>=2.0
+qdrant-client>=1.9
+sentence-transformers>=2.7
+openai>=1.11
